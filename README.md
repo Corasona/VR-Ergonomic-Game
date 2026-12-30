@@ -24,7 +24,7 @@ A Meta Quest application, built in Unity as part of a master's thesis, that guid
 ### Seated routine (9 exercises, 570 s)
 
 | # | Exercise | Duration (s) | Feedback mode |
-
+|---|---|---|---|
 | 1 | Seated Head Turns | 40 | Head only |
 | 2 | Seated Lateral Neck Tilts | 40 | Head only |
 | 3 | Seated Arm & Hand Shake-Out | 40 | Joint direction |
